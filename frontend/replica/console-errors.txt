@@ -1,0 +1,8 @@
+Access to XMLHttpRequest at 'https://sparindia.com/api/search.json' from origin 'https://www.sparindia.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: Redirect is not allowed for a preflight request.
+Failed to load resource: net::ERR_FAILED
+AxiosError
+Error: <svg> attribute viewBox: Expected number, "0 0 100% 250".
+Error: <svg> attribute viewBox: Expected number, "0 0 100% 76".
+Error fetching data: TypeError: Cannot read properties of undefined (reading 'map')
+    at Object.fetchWishlistData [as queryFn] (https://www.sparindia.com/_next/static/chunks/6700-9b95e4103d352b9a.js:1:19900)
+Error: <svg> attribute viewBox: Expected number, "0 0 100% 120".

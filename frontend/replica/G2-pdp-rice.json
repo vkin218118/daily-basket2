@@ -1,0 +1,68 @@
+{
+  "body": "Current Location\nEnable Location to get nearest stores. Enable Location\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\n\nNo product found\n\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved",
+  "buttons": [
+    {
+      "text": "Current Location Enable Location to get nearest stores. Enable Location",
+      "aria": null
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication"
+    }
+  ],
+  "headings": [],
+  "priceish": [
+    "Current Location Enable Location to get nearest stores. Enable Location",
+    "Current Location",
+    "Enable Location to get nearest stores. Enable Location",
+    "Enable Location to get nearest stores.",
+    "Enable Location",
+    "Search Categories Deals 0 Cart Login SPAR Recipe Box",
+    "Categories",
+    "Deals",
+    "Login SPAR Recipe Box",
+    "Login",
+    "Your Account FAQS Store List",
+    "Store List",
+    "Help & Support Share Feedback Call Us",
+    "Help & Support",
+    "Call Us",
+    "About Us Terms Privacy Policy Return & Refund Policy",
+    "Privacy Policy",
+    "Return & Refund Policy",
+    "SPAR India © All rights Reserved"
+  ],
+  "imgAlts": [
+    "Spar",
+    "search",
+    "category",
+    "deals",
+    "carousel-image",
+    "app-store-image",
+    "paly-store-image",
+    "facebook",
+    "twitter",
+    "instagram",
+    "youtube"
+  ],
+  "links": [
+    "Search",
+    "Categories",
+    "Deals",
+    "SPAR Recipe Box",
+    "Your Account",
+    "FAQS",
+    "Store List",
+    "Help & Support",
+    "Share Feedback",
+    "Call Us",
+    "About Us",
+    "Terms",
+    "Privacy Policy",
+    "Return & Refund Policy"
+  ]
+}

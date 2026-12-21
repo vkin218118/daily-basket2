@@ -1,0 +1,165 @@
+{
+  "title": "FAQ - Your Ultimate Shopping Guide |SPAR India",
+  "url": "https://www.sparindia.com/faq",
+  "body": "Current Location\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\nFAQs\nRegistration\nHow do I register?\nAre there any charges for registration?\nCan I have multiple registrations?\nOrders\nHow do I order?\nCan I change my delivery address after placing the order?\nCan I change my delivery slot after placing the order?\nShipping & Delivery\nHow do I check if you deliver in my area?\nHow do I change my shipping address?\nReturns & Refunds\nWhat is your Online Return and Exchange policy ?\nWhat is your Store Return and Exchange policy?\nMy Account\nWhat is My Account?\nHow can I change my registered mobile number?\nPayments\nWhat are the modes of payment?\nAre there any hidden charges?\nLandmark Rewards\nWhat is Landmark Rewards?\nHow to be a member of Landmark Rewards?\nHow long is Landmark Rewards membership valid for?\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved",
+  "links": [
+    {
+      "text": "",
+      "href": "/"
+    },
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "SPAR Recipe Box",
+      "href": "/millets%7D"
+    },
+    {
+      "text": "Your Account",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "FAQS",
+      "href": "/faq"
+    },
+    {
+      "text": "Store List",
+      "href": "/store-locator"
+    },
+    {
+      "text": "Help & Support",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Share Feedback",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Call Us",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Terms",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "href": "/return-policy"
+    },
+    {
+      "text": "",
+      "href": "https://apps.apple.com/in/app/spar-india-online-shopping-app/id1336384894"
+    },
+    {
+      "text": "",
+      "href": "https://play.google.com/store/apps/details?id=com.spar.india"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Current Location",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button",
+      "disabled": false
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication",
+      "disabled": false
+    }
+  ],
+  "inputs": [],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "FAQs"
+    }
+  ],
+  "dialogs": [],
+  "productLinks": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    }
+  ],
+  "priceish": [],
+  "css": [
+    {
+      "sel": "header",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(89, 89, 89)",
+      "font": "__Manrope_6b03d3, __Manrope_Fallback_6b03d3",
+      "size": "16px",
+      "weight": "400",
+      "radius": "0px",
+      "height": "80px"
+    },
+    {
+      "sel": "button",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "font": "__Manrope_6b03d3, __Manrope_Fallback_6b03d3",
+      "size": "15px",
+      "weight": "400",
+      "radius": "12px",
+      "height": "45px"
+    },
+    {
+      "sel": "input",
+      "bg": "rgb(245, 245, 245)",
+      "color": "rgb(0, 0, 0)",
+      "font": "__Manrope_6b03d3, __Manrope_Fallback_6b03d3",
+      "size": "14px",
+      "weight": "400",
+      "radius": "6px",
+      "height": "45px"
+    },
+    {
+      "sel": "a",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(89, 89, 89)",
+      "font": "__Manrope_6b03d3, __Manrope_Fallback_6b03d3",
+      "size": "16px",
+      "weight": "400",
+      "radius": "0px",
+      "height": "20.9531px"
+    },
+    {
+      "sel": "h1",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 15, 8)",
+      "font": "__Manrope_6b03d3, __Manrope_Fallback_6b03d3",
+      "size": "16px",
+      "weight": "700",
+      "radius": "0px",
+      "height": "36px"
+    }
+  ],
+  "dims": {
+    "scrollW": 1440,
+    "scrollH": 2391,
+    "viewportW": 1440,
+    "viewportH": 1000
+  }
+}

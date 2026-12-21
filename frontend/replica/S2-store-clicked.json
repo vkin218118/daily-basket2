@@ -1,0 +1,334 @@
+{
+  "url": "https://www.sparindia.com/",
+  "body": "Pick Up\nSPAR Hypermarket Bannerghatta Road\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\n\nGrocery & Kitchen\n\nSee all\n\nAtta,Rice & Dal\n\nCooking Oil\n\nGhee & Vanaspati\n\nMasala & Spices\n\nFruits & Vegetables\n\nDairy, Bread & Eggs\n\nDry Fruits\n\nOrganic Food\n\nSnacks & Drinks\n\nSee all\n\nBiscuits & Cookies\n\nBreakfast Cereals\n\nPasta & Noodles\n\nJams & Spreads\n\nSweets & Chocolates\n\nChips & Namkeens\n\nDrinks & Juices\n\nTea,Coffee & Beverages\n\nBeauty & Personal Care\n\nSee all\n\nOral care\n\nHair Care\n\nBath & Body\n\nSkin Care\n\nFeminine Needs\n\nBaby Care\n\nBeauty & Cosmetics\n\nHealth & Pharma\n\nHousehold Essentials\n\nSee all\n\nCleaning needs\n\nHome Appliances\n\nCookware\n\nFreshners & Repellents\n\nDetergents & Fabric Care\n\nKitchen Storage\n\nHome Improvement\n\nBrand Spotlight\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved",
+  "buttons": [
+    {
+      "text": "Pick Up SPAR Hypermarket Bannerghatta Road",
+      "aria": null
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication"
+    }
+  ],
+  "inputs": [],
+  "dialogs": [],
+  "headings": [
+    "Brand Spotlight"
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "/"
+    },
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "SPAR Recipe Box",
+      "href": "/millets%7D"
+    },
+    {
+      "text": "See all",
+      "href": "/categories/grocery/rice-rice-products"
+    },
+    {
+      "text": "Atta,Rice & Dal",
+      "href": "/categories/grocery/rice-rice-products"
+    },
+    {
+      "text": "Cooking Oil",
+      "href": "/categories/grocery/cooking-oil"
+    },
+    {
+      "text": "Ghee & Vanaspati",
+      "href": "/categories/grocery/ghee-vanaspati"
+    },
+    {
+      "text": "Masala & Spices",
+      "href": "/categories/grocery/masala-spices"
+    },
+    {
+      "text": "Fruits & Vegetables",
+      "href": "/categories/fruits-vegetables/fresh-fruits"
+    },
+    {
+      "text": "Dairy, Bread & Eggs",
+      "href": "/categories/dairy-beverages/dairy"
+    },
+    {
+      "text": "Dry Fruits",
+      "href": "/categories/grocery/dry-fruits"
+    },
+    {
+      "text": "Organic Food",
+      "href": "/categories/grocery/organic-food"
+    },
+    {
+      "text": "See all",
+      "href": "/categories/packaged-food/biscuits-cookies"
+    },
+    {
+      "text": "Biscuits & Cookies",
+      "href": "/categories/packaged-food/biscuits-cookies"
+    },
+    {
+      "text": "Breakfast Cereals",
+      "href": "/categories/packaged-food/breakfast-cereals"
+    },
+    {
+      "text": "Pasta & Noodles",
+      "href": "/categories/packaged-food/pasta-noodles"
+    },
+    {
+      "text": "Jams & Spreads",
+      "href": "/categories/packaged-food/jams-spreads"
+    },
+    {
+      "text": "Sweets & Chocolates",
+      "href": "/categories/packaged-food/sweets"
+    },
+    {
+      "text": "Chips & Namkeens",
+      "href": "/categories/packaged-food/snacks-farsans"
+    },
+    {
+      "text": "Drinks & Juices",
+      "href": "/categories/dairy-beverages/beverages"
+    },
+    {
+      "text": "Tea,Coffee & Beverages",
+      "href": "/categories/dairy-beverages/beverages"
+    },
+    {
+      "text": "See all",
+      "href": "/categories/personal-care/oral-care"
+    },
+    {
+      "text": "Oral care",
+      "href": "/categories/personal-care/oral-care"
+    },
+    {
+      "text": "Hair Care",
+      "href": "/categories/personal-care/hair-care"
+    },
+    {
+      "text": "Bath & Body",
+      "href": "/categories/personal-care/skin-care"
+    },
+    {
+      "text": "Skin Care",
+      "href": "/categories/personal-care/skin-care"
+    },
+    {
+      "text": "Feminine Needs",
+      "href": "/categories/personal-care/sanitary-napkins"
+    },
+    {
+      "text": "Baby Care",
+      "href": "/categories/baby-care-kids/baby-care"
+    },
+    {
+      "text": "Beauty & Cosmetics",
+      "href": "/categories/personal-care/beauty-products"
+    },
+    {
+      "text": "Health & Pharma",
+      "href": "/categories/personal-care/health-wellness"
+    },
+    {
+      "text": "See all",
+      "href": "/categories/home-kitchen/detergent-fabric-care"
+    },
+    {
+      "text": "Cleaning needs",
+      "href": "/categories/home-kitchen/cleaners"
+    },
+    {
+      "text": "Home Appliances",
+      "href": "/categories/home-kitchen/kitchen-dining"
+    },
+    {
+      "text": "Cookware",
+      "href": "/categories/home-kitchen/kitchen-cookware-serveware"
+    },
+    {
+      "text": "Freshners & Repellents",
+      "href": "/categories/home-kitchen/freshners-repellents"
+    },
+    {
+      "text": "Detergents & Fabric Care",
+      "href": "/category/detergent-fabric-care"
+    },
+    {
+      "text": "Kitchen Storage",
+      "href": "/category/kitchen-storage"
+    },
+    {
+      "text": "Home Improvement",
+      "href": "/category/home-improvement"
+    },
+    {
+      "text": "",
+      "href": "/category/fruits-vegetables-b"
+    },
+    {
+      "text": "",
+      "href": "/category/luggage-travel"
+    },
+    {
+      "text": "",
+      "href": "/category/1st-banner-upto-50-off-froze"
+    },
+    {
+      "text": "",
+      "href": "/category/beverages-banner"
+    },
+    {
+      "text": "",
+      "href": "/category/snacks-farsan"
+    },
+    {
+      "text": "",
+      "href": "/category/electronics"
+    },
+    {
+      "text": "",
+      "href": "/category/amul"
+    },
+    {
+      "text": "",
+      "href": "/category/cadbury"
+    },
+    {
+      "text": "",
+      "href": "/category/prestige"
+    },
+    {
+      "text": "Your Account",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "FAQS",
+      "href": "/faq"
+    },
+    {
+      "text": "Store List",
+      "href": "/store-locator"
+    },
+    {
+      "text": "Help & Support",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Share Feedback",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Call Us",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Terms",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "href": "/return-policy"
+    },
+    {
+      "text": "",
+      "href": "https://apps.apple.com/in/app/spar-india-online-shopping-app/id1336384894"
+    },
+    {
+      "text": "",
+      "href": "https://play.google.com/store/apps/details?id=com.spar.india"
+    },
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Category",
+      "href": "/categories"
+    },
+    {
+      "text": "Recipes",
+      "href": "millets%7D"
+    },
+    {
+      "text": "0Cart",
+      "href": "/cart"
+    }
+  ],
+  "priceish": [],
+  "imgAlts": [
+    "Spar",
+    "search",
+    "category",
+    "deals",
+    "carousel-image",
+    "welcome-image",
+    "Atta,Rice &amp; Dal",
+    "Cooking Oil",
+    "Ghee &amp; Vanaspati",
+    "Masala &amp; Spices",
+    "Fruits &amp; Vegetables",
+    "Dairy, Bread &amp; Eggs",
+    "Dry Fruits",
+    "Organic Food",
+    "Biscuits &amp; Cookies",
+    "Breakfast Cereals",
+    "Pasta &amp; Noodles",
+    "Jams &amp; Spreads",
+    "Sweets &amp; Chocolates",
+    "Chips &amp; Namkeens",
+    "Drinks &amp; Juices",
+    "Tea,Coffee &amp; Beverages",
+    "Oral care",
+    "Hair Care",
+    "Bath &amp; Body",
+    "Skin Care",
+    "Feminine Needs",
+    "Baby Care",
+    "Beauty &amp; Cosmetics",
+    "Health &amp; Pharma",
+    "Cleaning needs",
+    "Home Appliances",
+    "Cookware",
+    "Freshners &amp; Repellents",
+    "490image",
+    "3307image",
+    "2698image",
+    "18393image",
+    "18396image",
+    "18405image",
+    "app-store-image",
+    "paly-store-image",
+    "facebook",
+    "twitter",
+    "instagram",
+    "youtube"
+  ]
+}

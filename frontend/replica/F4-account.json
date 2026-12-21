@@ -1,0 +1,176 @@
+{
+  "url": "https://www.sparindia.com/my-account/account-settings",
+  "title": "Account Settings",
+  "body": "Current Location\nEnable Location to get nearest stores. Enable Location\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\nMy Account\nPersonal Details\n\nAdd, change personal information\n\nMy Orders\n\nSee live, past & cancelled order\n\nAddresses\n\nManage addresses\n\nFavourites\n\nSaved products\n\nLandmark Rewards\n\nEarn and spend valuable loyalty points for instant savings.\n\nSaved Recipes\n\nSaved Recipes\n\nSPAR Stores\nShare App\nFAQS\n\nAdditional Information\n\nGet Help\n\nHelp, support, chat with us & call\n\nTerms & Conditions\n\nterms & services\n\nPrivacy Policy\n\nPrivacy policy\n\nLogout\nPersonal Details\nFull Name *\nEmail Address *\nDate of Birth *\nGender*\nNote : Date of Birth & Gender Cannot be Updated!\nCancel\nUpdate\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved",
+  "buttons": [
+    {
+      "text": "Current Location Enable Location to get nearest stores. Enable Location",
+      "aria": null
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication"
+    },
+    {
+      "text": "Logout",
+      "aria": null
+    },
+    {
+      "text": "Cancel",
+      "aria": null
+    },
+    {
+      "text": "Update",
+      "aria": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "fullName",
+      "placeholder": "",
+      "aria": null,
+      "type": "text"
+    },
+    {
+      "name": "email",
+      "placeholder": "",
+      "aria": null,
+      "type": "email"
+    },
+    {
+      "name": "date_of_birth",
+      "placeholder": "",
+      "aria": null,
+      "type": "date"
+    },
+    {
+      "name": "",
+      "placeholder": "",
+      "aria": null,
+      "type": "text"
+    }
+  ],
+  "dialogs": [],
+  "headings": [
+    "My Account",
+    "Personal Details",
+    "My Orders",
+    "Addresses",
+    "Favourites",
+    "Landmark Rewards",
+    "Saved Recipes",
+    "SPAR Stores",
+    "Share App",
+    "FAQS",
+    "Get Help",
+    "Terms & Conditions",
+    "Privacy Policy",
+    "Personal Details"
+  ],
+  "links": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "SPAR Recipe Box",
+      "href": "/millets%7D"
+    },
+    {
+      "text": "Personal Details Add, change personal information",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "My Orders See live, past & cancelled order",
+      "href": "/my-account/orders"
+    },
+    {
+      "text": "Addresses Manage addresses",
+      "href": "/my-account/saved-address"
+    },
+    {
+      "text": "Favourites Saved products",
+      "href": "/my-account/wishlist"
+    },
+    {
+      "text": "Landmark Rewards Earn and spend valuable loyalty points for instant savings.",
+      "href": "/lmr-profile"
+    },
+    {
+      "text": "Saved Recipes Saved Recipes",
+      "href": "/my-account/saved-recipes"
+    },
+    {
+      "text": "SPAR Stores",
+      "href": "/my-account/stores"
+    },
+    {
+      "text": "FAQS Additional Information",
+      "href": "/faq"
+    },
+    {
+      "text": "Get Help Help, support, chat with us & call",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Terms & Conditions terms & services",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy Privacy policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Your Account",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "FAQS",
+      "href": "/faq"
+    },
+    {
+      "text": "Store List",
+      "href": "/store-locator"
+    },
+    {
+      "text": "Help & Support",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Share Feedback",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Call Us",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Terms",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "href": "/return-policy"
+    }
+  ]
+}

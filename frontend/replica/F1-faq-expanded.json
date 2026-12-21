@@ -1,0 +1,82 @@
+{
+  "url": "https://www.sparindia.com/faq",
+  "title": "FAQ - Your Ultimate Shopping Guide |SPAR India",
+  "body": "Current Location\nEnable Location to get nearest stores. Enable Location\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\nFAQs\nRegistration\nHow do I register?\nAre there any charges for registration?\nCan I have multiple registrations?\nYou can associate your E-mail address and Contact number to one account only.\nOrders\nHow do I order?\nCan I change my delivery address after placing the order?\nCan I change my delivery slot after placing the order?\nDelivery slot cannot be changed once the order is placed. In case of an urgent requirement of change of the slot, please contact our Customer Support team and we will try our best to accommodate your request.\nShipping & Delivery\nHow do I check if you deliver in my area?\nHow do I change my shipping address?\nYou can change your addresses by Signing into your Account > My Account > Addresses > Edit Address you want your order to be delivered to or Add a new Address by Clicking on +\".\n\nOnce the order is been placed, shipping address can't be changed.\nReturns & Refunds\nWhat is your Online Return and Exchange policy ?\nWhat is your Store Return and Exchange policy?\nAt SPAR. Our endeavor is to bring you Superior Quality Products at all times, If, for some reason you wish to exchange, we would be pleased do so within 14 days from the date of purchase against submission of Original invoice to the same store.\n\nAll Electric. Elctronic. Luggage & Information Technology products shall be subject to manufacturer's warranty only and is not covered under this exchange policy. After sales service, wherever is applicable, will be provided by the authorized service centers of the respective manufacturers. based on their terms and conditions warranty.\n\nFor reasons health & hygiene uergarments, personal care products, swimwear, socks, cosmetics, crockery, jewellery, frozen foods, dairy and bakery products, loose staples & dry fruits, fruits and vegetables, baby food, liquor, tobacco, over the counter medication (OTO & Products of similar nature will not be Exchanged\n\nExchanged/refund will not be entertained on altered, damaged, used, discounted products and merchandise purchased on promotional sale.\n\nAll products returned should be unused. undamaged and in saleable condition.\n\nRefund will be through a credit note for onetime use valid for 30 days from the date of issue to be redeemed in the same store. No duplicate credit note will be issued in lieu of damaged/lost defaced mutilated Credit Note's.\n\nWhile our endeavor is to be flexible, In case any dispute, shall be subject to Bengaluru jurisdiction only.\nMy Account\nWhat is My Account?\nHow can I change my registered mobile number?\nTo change your registered mobile number, you must contact our customer care team at 18605009418 or write us at care@sparindia.com (11am – 8pm) Monday - Sunday. Our Customer Care will change the registered number on your behalf and same will reflect on your account within two working days.\nPayments\nWhat are the modes of payment?\nAre there any hidden charges?\nAll the products listed on the website will be sold at Indian Rupees either at MRP (Inclusive of all taxes) or at an Offer/Discounted price with taxes, unless and otherwise specified.\nPrices of fresh produce, meat, fish, & poultry products may change. There could be differences in ordered prices & the final invoice amount. Please pay as per the final invoice handed over to you at the time of delivery.\nLandmark Rewards\nWhat is Landmark Rewards?\nHow to be a member of Landmark Rewards?\nHow long is Landmark Rewards membership valid for?\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved",
+  "buttons": [
+    {
+      "text": "Current Location Enable Location to get nearest stores. Enable Location",
+      "aria": null
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication"
+    }
+  ],
+  "inputs": [],
+  "dialogs": [],
+  "headings": [
+    "FAQs"
+  ],
+  "links": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "SPAR Recipe Box",
+      "href": "/millets%7D"
+    },
+    {
+      "text": "Your Account",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "FAQS",
+      "href": "/faq"
+    },
+    {
+      "text": "Store List",
+      "href": "/store-locator"
+    },
+    {
+      "text": "Help & Support",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Share Feedback",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Call Us",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Terms",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "href": "/return-policy"
+    }
+  ]
+}

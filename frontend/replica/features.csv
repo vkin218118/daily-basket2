@@ -1,0 +1,106 @@
+feature,area,priority,original,clone,notes
+Responsive storefront shell,shell,must,yes,no,Desktop/mobile layouts; 1440 and 390 captures
+Sticky desktop header,shell,must,yes,no,Location + logo + search + nav + cart + login
+Mobile header and fixed bottom nav,shell,must,yes,no,Home / Category / Recipes / Cart; 56px
+Global footer,shell,must,yes,no,Account, support, company, legal, app badges, social
+Geolocation prompt and denied state,location,must,yes,no,Header message when location is blocked
+Delivery-mode chooser,fulfilment,must,yes,no,Home Delivery vs Store Pickup radio cards
+Store picker with search,fulfilment,must,yes,no,Nearby Stores list + Search Stores + directions
+Pickup store context in header,fulfilment,must,yes,no,Header changes to Pick Up <store>
+Store locator,stores,must,yes,no,25 stores with address and View Direction
+Hero carousel,home,must,yes,no,Full-width promotional banner
+Category rails,home,must,yes,no,Four rails x 8 tiles + See all
+Category index,catalog,must,yes,no,Full department/subcategory tree
+Category listing page,catalog,must,yes,no,Breadcrumb + count + grid; reference stuck loading
+Guest browsing without login,auth,must,yes,no,Browse/search/cart before sign-in; checkout gated
+Sort control,catalog,must,yes,no,Relevance / price low-high / price high-low / discount
+Pagination or infinite scroll,catalog,must,inferred,no,Product grid never loaded; pattern assumed
+Product card,catalog,must,inferred,no,Image, brand/name, pack, price, add/stepper, badges
+Product detail gallery,catalog,must,inferred,no,Multiple product images; not observable
+PDP product information,catalog,must,inferred,no,Brand, name, pack size, price, MRP, description
+Add to cart and quantity stepper,cart,must,inferred,no,Add and adjust quantity from card and PDP
+Store availability on PDP,catalog,must,inferred,no,Price/stock depends on selected store
+Header search,search,must,yes,no,What are you looking for? input + search action
+Search results page,search,must,yes,no,/product-search?name= query; category sidebar
+No-results state,search,must,yes,no,0 Products Found plus recommendations
+Empty cart,cart,must,yes,no,Empty Cart + Shop Now; mobile 0 items/Add More
+Cart line items,cart,must,inferred,no,Image/name/pack/price/quantity/remove
+Cart summary,cart,must,inferred,no,Subtotal, discount, fees, total
+Guest cart persistence,cart,must,yes,no,Cart survives refresh in the browser
+Cart count badge,cart,must,yes,no,Header and mobile nav count
+Phone login modal,auth,must,yes,no,+91 phone + Continue + terms sentence
+OTP verification,auth,must,inferred,no,OTP step and resend assumed; not observed
+Terms acceptance,auth,must,yes,no,Acceptance copy beneath phone login
+Personal details,account,must,yes,no,Name/email/DOB/gender; DOB and gender locked
+Address book CRUD,account,must,inferred,no,Addresses menu; add/edit/default inferred
+Order history,orders,must,yes,no,Live/past/cancelled; empty state observed
+Order detail and tracking,orders,must,inferred,no,Status timeline and item detail inferred
+Checkout review,checkout,must,inferred,no,Address, slot, payment, totals, place order
+Delivery vs pickup at checkout,checkout,must,inferred,no,Mode carried from global context
+Address selection at checkout,checkout,must,inferred,no,Choose or add delivery address
+Delivery slot picker,checkout,must,inferred,no,Date and time slot; availability rules in FAQ
+Payment method selector,checkout,must,inferred,no,COD, card, UPI, net banking, wallet, points
+Order confirmation,checkout,must,inferred,no,Order number, slot, summary, track CTA
+Order status timeline,orders,must,inferred,no,Placed/packed/out for delivery/delivered
+Serviceability by pincode,fulfilment,must,inferred,no,Deliverability checked against selected locality
+Help and support channels,support,must,yes,no,Chat, email, phone, FAQ preview
+FAQ accordion,support,must,yes,no,7 groups / 17 questions
+Policy pages,content,must,yes,no,About, terms, privacy, returns
+Empty loading and error states,states,must,yes,no,Cart/search/deals/account errors and PLP loading
+Accessibility baseline,quality,must,inferred,no,Labels, focus traps, keyboard, contrast, reduced motion
+Category mega menu,navigation,should,yes,no,Department columns in the header
+Brand spotlight,home,should,yes,no,Promoted brand rail
+Deals page,merchandising,should,yes,no,Listing shell; reference shows No Products Found
+Filters,catalog,should,inferred,no,Category/brand/price/discount/availability assumed
+Product badges,catalog,should,inferred,no,Discount/MRP/veg/bestseller markers
+Product recommendations,catalog,should,yes,no,Fresh Vegetables and Frequently Bought rails
+Recommendations on empty search,search,should,yes,no,Rails shown alongside 0 results
+Autocomplete and suggestions,search,should,inferred,no,Search-as-you-type assumed but not observed
+Coupon apply,cart,should,inferred,no,Coupon rules detailed in terms; UI not observed
+Save for later,cart,should,inferred,no,Move cart item to saved list
+Favourites list,account,should,yes,no,Favourites menu entry; interaction not observed
+Loyalty points,account,should,yes,no,Rewards menu and FAQ; points balance not observed
+Cancel order,orders,should,yes,no,Phone cancellation rules in FAQ/terms
+Return or refund request,orders,should,yes,no,Return policy and exclusions
+Invoice download,orders,should,inferred,no,Delivery invoice referenced in terms
+Reorder,orders,should,inferred,no,Repeat a past order
+Delivery and handling fees,checkout,should,inferred,no,Fees referenced in terms and cart internals
+Slot capacity and unavailable state,checkout,should,inferred,no,Slots subject to availability
+Feedback form,support,should,yes,no,Share Feedback link opens help
+Order notifications,support,should,inferred,no,Email/SMS updates assumed
+Saved recipes,content,should,yes,no,Saved Recipes menu entry
+Guarded account states,account,should,yes,no,Unavailable page when unauthenticated
+Searchable help,support,should,inferred,no,FAQ is accordion only; search not observed
+Analytics events,quality,should,inferred,no,Standard funnel/event instrumentation
+SEO metadata and sitemap,quality,should,yes,no,Public product sitemap and titles
+Recent searches,search,should,inferred,no,Helpful but not observed
+Brand pages,catalog,should,yes,no,Routes such as /category/amul
+Breadcrumbs,navigation,should,yes,no,Home / Department / Category
+Email receipt,orders,should,inferred,no,Confirmation receipt assumed
+Pickup instructions,fulfilment,should,inferred,no,Click-and-collect packing/bag rules in terms
+Product availability messaging,catalog,should,inferred,no,Out-of-stock/unavailable-at-store states
+Live chat,support,could,yes,no,Chat with Us link
+Recipe content,content,could,yes,no,Millet campaign page and tabs
+PWA install,platform,could,no,no,Not observed; useful for mobile retention
+App download links,platform,could,yes,no,iOS and Android store badges
+Social links,content,could,yes,no,Facebook/X/Instagram/YouTube icons in footer
+Product reviews,catalog,could,inferred,no,Not observed; typical grocery PDP feature
+Product comparison,catalog,could,no,no,Not observed
+Multi-language,platform,could,no,no,Only English observed
+Personalized home,home,could,inferred,no,Recommendation rails exist; personalization not verified
+Wallet,payments,could,yes,no,Wallet listed as payment mode in terms
+Gift cards,payments,could,yes,no,Gift card listed as payment mode in terms
+Subscription or repeat schedule,orders,could,no,no,Not observed
+Referral program,account,could,no,no,Not observed
+Store map,stores,could,inferred,no,View Direction links only
+Voice search,search,could,no,no,Not observed
+SPAR and Landmark trademarks,legal,skip,yes,no,Brand names/wordmarks/trade dress must not be reused
+Real catalogue prices and photos,content,skip,yes,no,64k SKU catalogue and proprietary imagery are not cloneable
+Real store inventory and POS,operations,skip,yes,no,Requires the retailer's systems and physical network
+Landmark Rewards partner network,loyalty,skip,yes,no,Cross-brand partner program cannot be reproduced
+Production payments and UPI,payments,skip,yes,no,Requires gateway contracts and credentials
+SMS and OTP provider,auth,skip,yes,no,Requires a real messaging provider and phone numbers
+Delivery fleet and live tracking,logistics,skip,yes,no,Requires operations, couriers and routing
+Real customer accounts and reviews,data,skip,yes,no,Private user/order/review data is not available
+Mobile app binaries,platform,skip,yes,no,iOS/Android apps and store listings are not part of the web clone
+Operational and regulatory licences,legal,skip,yes,no,FSSAI/food retail licences and staffing are operational

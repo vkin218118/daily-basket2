@@ -1,0 +1,121 @@
+{
+  "url": "https://www.sparindia.com/categories/grocery/rice-rice-products",
+  "title": "Shop Rice and Rice Products Online Delivery at Best Prices in India | SPAR India",
+  "body": "Current Location\nEnable Location to get nearest stores. Enable Location\nSearch\nCategories\nDeals\n0\nCart\nLogin\nSPAR Recipe Box\nHome\nLoading ...\n... products\nSort\nYour Account\nFAQS\nStore List\nHelp & Support\nShare Feedback\nCall Us\nAbout Us\nTerms\nPrivacy Policy\nReturn & Refund Policy\nSPAR brings its customers low prices every day. We offer a wide choice covering fresh & packaged food, grains, pulses, dairy, frozen, plastics, utensils, crockery, travel, stationery, & more. SPAR has 13,900 stores in 48 countries. In India, SPAR has 23 stores across 8 cities.\n\nSPAR India © All rights Reserved\n\n​\nSort\nSort by\nRelevance (Default)\nPrice : Low to High\nPrice : High to Low\nDiscount: High to Low\nClear Filters\nApply",
+  "buttons": [
+    {
+      "text": "Current Location Enable Location to get nearest stores. Enable Location",
+      "aria": null
+    },
+    {
+      "text": "0 Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Login",
+      "aria": "Authentication"
+    },
+    {
+      "text": "Sort",
+      "aria": null
+    },
+    {
+      "text": "Sort",
+      "aria": null
+    },
+    {
+      "text": "Clear Filters",
+      "aria": null
+    },
+    {
+      "text": "Apply",
+      "aria": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "text-lowest-price-key-sort",
+      "placeholder": "",
+      "aria": null,
+      "type": "radio"
+    },
+    {
+      "name": "text-highest-price-key-sort",
+      "placeholder": "",
+      "aria": null,
+      "type": "radio"
+    },
+    {
+      "name": "Discount: High to Low-key-sort",
+      "placeholder": "",
+      "aria": null,
+      "type": "radio"
+    }
+  ],
+  "dialogs": [
+    "​ Sort Sort by Relevance (Default) Price : Low to High Price : High to Low Discount: High to Low Clear Filters Apply"
+  ],
+  "headings": [],
+  "links": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "SPAR Recipe Box",
+      "href": "/millets%7D"
+    },
+    {
+      "text": "Home",
+      "href": "/"
+    },
+    {
+      "text": "Your Account",
+      "href": "/my-account/account-settings"
+    },
+    {
+      "text": "FAQS",
+      "href": "/faq"
+    },
+    {
+      "text": "Store List",
+      "href": "/store-locator"
+    },
+    {
+      "text": "Help & Support",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Share Feedback",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "Call Us",
+      "href": "/my-account/get-help"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Terms",
+      "href": "/terms"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "href": "/return-policy"
+    }
+  ]
+}

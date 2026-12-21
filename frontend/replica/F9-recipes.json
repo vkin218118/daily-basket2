@@ -1,0 +1,65 @@
+{
+  "url": "https://www.sparindia.com/millets%7D",
+  "title": "Millets",
+  "body": "Sorghum\nPearl\nProso\nLittle\nKodo\nBarnyard\nFoxtail\nFinger\nMixed Millet\nSPAR Shop\n\nMillet is more than just a grain. It's a powerhouse of nutrition, offering a wide array of benefits for your body and mind. Whether you're looking to enhance your diet or explore a sustainable food option, Millet is the perfect choice.\n\nHealth-promoting and nutritious crops\n\nhave a superior micronutrient profile and bioactive flavonoids compared to other cereals.\n\nLow glycemic index (GI)\n\nand are associated with diabetes prevention.\n\nGood source of minerals\n\nsuch as iron, zinc, and calcium.\n\nGluten-free grains\n\nmaking them safe for people with celiac disease to consume.\n\nPrevent hyperlipidemia and cardiovascular risk\n\nMillet positively contributes to managing and preventing these issues.\n\nWeight management\n\nMillets are beneficial for reducing weight, BMI, and high blood pressure.\n\nConvenient for urban population\n\nValue-added products and ready-to-eat categories are easily accessible.\n\nReduce the carbon footprint\n\nCultivating millet helps to reduce environmental impact.",
+  "buttons": [
+    {
+      "text": "SPAR Shop",
+      "aria": null
+    }
+  ],
+  "inputs": [],
+  "dialogs": [],
+  "headings": [
+    "Health-promoting and nutritious crops",
+    "Low glycemic index (GI)",
+    "Good source of minerals",
+    "Gluten-free grains",
+    "Prevent hyperlipidemia and cardiovascular risk",
+    "Weight management",
+    "Convenient for urban population",
+    "Reduce the carbon footprint"
+  ],
+  "links": [
+    {
+      "text": "Sorghum",
+      "href": "millet-landing?millet=sorghum"
+    },
+    {
+      "text": "Pearl",
+      "href": "millet-landing?millet=pearl"
+    },
+    {
+      "text": "Proso",
+      "href": "millet-landing?millet=proso"
+    },
+    {
+      "text": "Little",
+      "href": "millet-landing?millet=little"
+    },
+    {
+      "text": "Kodo",
+      "href": "millet-landing?millet=kodo"
+    },
+    {
+      "text": "Barnyard",
+      "href": "millet-landing?millet=barnyard"
+    },
+    {
+      "text": "Foxtail",
+      "href": "millet-landing?millet=foxtail"
+    },
+    {
+      "text": "Finger",
+      "href": "millet-landing?millet=finger"
+    },
+    {
+      "text": "Mixed Millet",
+      "href": "millet-landing?millet=mixed millet"
+    },
+    {
+      "text": "SPAR Shop",
+      "href": "/"
+    }
+  ]
+}

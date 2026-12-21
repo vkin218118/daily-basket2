@@ -1,0 +1,56 @@
+{
+  "title": "CartPage",
+  "url": "https://www.sparindia.com/cart",
+  "body": "Empty Cart\nDon't Let Your Cart Go Bare, Let's Shop Together\nShop Now\nMy Cart\n0 items\nAdd More",
+  "links": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    },
+    {
+      "text": "Shop Now",
+      "href": "/"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Current Location",
+      "aria": null
+    },
+    {
+      "text": "0Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Continue",
+      "aria": "Authentication"
+    },
+    {
+      "text": "Shop Now",
+      "aria": null
+    },
+    {
+      "text": "Add More",
+      "aria": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "search",
+      "placeholder": "What are you looking for?"
+    }
+  ],
+  "dims": {
+    "w": 390,
+    "h": 844,
+    "vw": 390
+  }
+}

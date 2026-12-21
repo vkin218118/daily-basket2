@@ -1,0 +1,48 @@
+{
+  "title": "",
+  "url": "https://www.sparindia.com/categories/grocery",
+  "body": "Sort",
+  "links": [
+    {
+      "text": "Search",
+      "href": "/product-search"
+    },
+    {
+      "text": "Categories",
+      "href": "/categories"
+    },
+    {
+      "text": "Deals",
+      "href": "/deals"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Current Location",
+      "aria": null
+    },
+    {
+      "text": "0Cart",
+      "aria": "cart-button"
+    },
+    {
+      "text": "Continue",
+      "aria": "Authentication"
+    },
+    {
+      "text": "Sort",
+      "aria": null
+    }
+  ],
+  "inputs": [
+    {
+      "name": "search",
+      "placeholder": "What are you looking for?"
+    }
+  ],
+  "dims": {
+    "w": 390,
+    "h": 844,
+    "vw": 390
+  }
+}

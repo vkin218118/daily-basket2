@@ -1,0 +1,15 @@
+{
+  "url": "https://www.sparindia.com/my-account/favourites",
+  "title": "Spar",
+  "body": "We're sorry! This page is currently unavailable. We request you to please try again later.\n\nBack to Home",
+  "buttons": [],
+  "inputs": [],
+  "dialogs": [],
+  "headings": [],
+  "links": [
+    {
+      "text": "Back to Home",
+      "href": "/"
+    }
+  ]
+}
