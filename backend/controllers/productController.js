@@ -40,7 +40,7 @@ async function listProducts(req, res) {
 
 async function getProduct(req, res) {
   const product = await productModel.findByIdOrSlug(req.params.idOrSlug);
-  if (!product) throw notFound('Product not found');
+  if (!await productModel.isPurchasable(product)) throw notFound('Product not found');
   return res.status(200).json({ success: true, product: serializeProduct(product) });
 }
 

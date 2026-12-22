@@ -35,8 +35,23 @@ function buildFilter({ search, category, department, tag, featured, minPrice, ma
   return filter;
 }
 
+// Products of suspended shops must not appear in the storefront.
+async function suspendedStoreIds() {
+  const stores = await getDB().collection('stores')
+    .find({ status: { $exists: true, $ne: 'active' } }, { projection: { id: 1 } }).toArray();
+  return stores.map((store) => store.id);
+}
+
+async function isPurchasable(product) {
+  if (!product || product.active === false || product.archived === true) return false;
+  if (!product.storeId) return true;
+  return !(await suspendedStoreIds()).includes(product.storeId);
+}
+
 async function listProducts(filters, { page, limit, skip }) {
   const filter = buildFilter(filters);
+  const hidden = await suspendedStoreIds();
+  if (hidden.length) filter.storeId = { $nin: hidden };
   const sort = SORT_OPTIONS[filters.sort] || SORT_OPTIONS.newest;
 
   const [items, total] = await Promise.all([
@@ -225,6 +240,7 @@ async function countByCategory(slug) {
 }
 
 module.exports = {
+  isPurchasable,
   listProducts,
   findByIdOrSlug,
   findSellerProduct,
