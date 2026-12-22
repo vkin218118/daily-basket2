@@ -1,0 +1,158 @@
+{
+  "recipes": [
+    {
+      "slug": "millet-roast-bowl",
+      "title": "Millet & roast veg bowl",
+      "subtitle": "A warm, grain-forward bowl for a slow evening.",
+      "time": "25 min",
+      "serves": "Serves 2",
+      "icon": "salad",
+      "tone": "sage",
+      "tags": "vegetarian, gluten-free",
+      "ingredients": "1 cup cooked little millet\n1 carrot, sliced\n1 cup broccoli florets\n2 tbsp peanut butter\n1 lime\nChilli flakes and salt",
+      "steps": "Roast the carrot and broccoli at 220°C for 18 minutes.\nWhisk peanut butter, lime and a splash of warm water.\nFold the millet through the vegetables and finish with the dressing.",
+      "order": 1
+    },
+    {
+      "slug": "overnight-oats",
+      "title": "Overnight oats, three ways",
+      "subtitle": "Make one jar tonight; thank yourself tomorrow.",
+      "time": "10 min + overnight",
+      "serves": "Serves 2",
+      "icon": "wheat",
+      "tone": "butter",
+      "tags": "breakfast, high-fibre",
+      "ingredients": "1 cup rolled oats\n1 cup milk of choice\n2 tbsp yogurt\n1 tbsp honey\nFruit and nuts to finish",
+      "steps": "Stir the oats, milk, yogurt and honey together.\nDivide into jars and chill overnight.\nTop with fruit and nuts before eating.",
+      "order": 2
+    },
+    {
+      "slug": "paneer-tikka-wrap",
+      "title": "Paneer tikka wrap",
+      "subtitle": "A quick lunch with a little char and crunch.",
+      "time": "20 min",
+      "serves": "Serves 2",
+      "icon": "sandwich",
+      "tone": "peach",
+      "tags": "vegetarian, high-protein",
+      "ingredients": "200 g paneer, cubed\n2 tbsp yogurt\n1 tsp garam masala\n2 whole wheat wraps\nSliced onion and mint chutney",
+      "steps": "Marinate the paneer in yogurt and spices for 10 minutes.\nSear in a hot pan until lightly charred.\nWarm the wraps and layer with paneer, onion and chutney.",
+      "order": 3
+    }
+  ],
+  "faqs": [
+    {
+      "category": "Ordering",
+      "question": "How do I place an order?",
+      "answer": "Choose delivery or pickup, add items to your basket, then head to checkout. Sign in with your phone, pick an address or store, choose a slot and confirm. This demo does not charge real money.",
+      "order": 1
+    },
+    {
+      "category": "Ordering",
+      "question": "Do you deliver to my area?",
+      "answer": "Delivery is available around each Daily Basket store. Enter your pincode in the fulfilment chooser to check. If we are not there yet, you can still choose pickup.",
+      "order": 2
+    },
+    {
+      "category": "Ordering",
+      "question": "Can I switch between delivery and pickup?",
+      "answer": "Yes. Open the location control in the header and choose the other mode. Your basket stays with you; the delivery fee and available slots update.",
+      "order": 3
+    },
+    {
+      "category": "Delivery & pickup",
+      "question": "When will my order arrive?",
+      "answer": "Pick the slot that suits you at checkout. Express delivery is shown when the store has capacity. Pickup orders are usually ready in 30 minutes.",
+      "order": 4
+    },
+    {
+      "category": "Delivery & pickup",
+      "question": "Can I change my slot after ordering?",
+      "answer": "In this demo, an order can be cancelled from its detail page before it is packed. A real store would let support move a slot up to four hours before the window.",
+      "order": 5
+    },
+    {
+      "category": "Delivery & pickup",
+      "question": "What should I bring for pickup?",
+      "answer": "Bring your order number and phone. You can bring your own bag or add a reusable bag at the store. We will hold the order for two hours after the slot starts.",
+      "order": 6
+    },
+    {
+      "category": "Payments",
+      "question": "What payment methods can I use?",
+      "answer": "The demo supports UPI, card, net banking and cash on delivery. All online payments are simulated and clearly labelled; no card details are collected or stored.",
+      "order": 7
+    },
+    {
+      "category": "Payments",
+      "question": "Is there a delivery fee?",
+      "answer": "Delivery is free over ₹499. Below that, a ₹39 fee applies. Pickup is always free. A small handling fee is shown in the cart summary.",
+      "order": 8
+    },
+    {
+      "category": "Payments",
+      "question": "How do coupons work?",
+      "answer": "Enter a code in the cart or at checkout. The minimum order and discount are shown before you apply it. Only one coupon can be used per order.",
+      "order": 9
+    },
+    {
+      "category": "Payments",
+      "question": "Do you accept cash on delivery?",
+      "answer": "Yes, cash on delivery is available for eligible orders. In a real store, a maximum order value and serviceability check would apply.",
+      "order": 10
+    },
+    {
+      "category": "Returns",
+      "question": "How do returns work?",
+      "answer": "If something is not right, tell us at delivery or request a return from the order page within 24 hours for fresh items and 7 days for dry goods. Some categories, including personal care and frozen food, cannot be returned.",
+      "order": 11
+    },
+    {
+      "category": "Returns",
+      "question": "When will I get my refund?",
+      "answer": "Approved refunds go back to the original payment method. Card refunds can take 5–15 business days depending on the bank. Demo orders do not move real money.",
+      "order": 12
+    },
+    {
+      "category": "Account",
+      "question": "How do I update my profile?",
+      "answer": "Open Account, then Personal Details. You can change your name and email. Your phone number is the sign-in identity and stays fixed in this demo.",
+      "order": 13
+    },
+    {
+      "category": "Account",
+      "question": "What are Basket Points?",
+      "answer": "Basket Points are a demo loyalty balance. You earn 2 points for every ₹100 spent and can see the balance under Account → Rewards. Points are not redeemable for real value.",
+      "order": 14
+    }
+  ],
+  "heroSlides": [
+    {
+      "kicker": "The everyday shop",
+      "title": "Good food. Good mood.",
+      "body": "Fresh produce, pantry staples and the small things that make a week run smoothly.",
+      "cta": "Shop the market",
+      "href": "/category/fresh-vegetables",
+      "aside": "Free delivery over ₹499",
+      "order": 1
+    },
+    {
+      "kicker": "New this week",
+      "title": "A pantry with a point of view.",
+      "body": "Millets, cold-pressed oils and small-batch staples from people who care how things are made.",
+      "cta": "Meet the makers",
+      "href": "/search?q=millet",
+      "aside": "Small brands, big flavour",
+      "order": 2
+    },
+    {
+      "kicker": "Pickup, your way",
+      "title": "Skip the queue. Keep the ritual.",
+      "body": "Order before 4 pm and collect from your neighbourhood store the same evening.",
+      "cta": "Choose a store",
+      "href": "/stores",
+      "aside": "Ready in 30 minutes",
+      "order": 3
+    }
+  ]
+}
