@@ -13,13 +13,14 @@ import {
   Search,
   ShieldCheck,
 } from 'lucide-react';
-import { faqCategories, faqs } from '../data';
+import { useCms } from '../store/CmsContext';
 import { cx } from '../lib/format';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { useShop } from '../store/ShopContext';
 
 export function HelpPage() {
   const { notify, setAuthOpen } = useShop();
+  const { faqs, faqCategories } = useCms();
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('All');
 
@@ -30,7 +31,7 @@ export function HelpPage() {
       if (!term) return true;
       return `${faq.question} ${faq.answer} ${faq.category}`.toLowerCase().includes(term);
     });
-  }, [category, query]);
+  }, [category, query, faqs]);
 
   return (
     <div className="container-page py-7 sm:py-10">

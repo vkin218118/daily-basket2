@@ -16,11 +16,10 @@ import {
   brands,
   dealProducts,
   departments,
-  heroSlides,
   productBySlug,
   productsByDepartment,
-  recipes,
 } from '../data';
+import { useCms } from '../store/CmsContext';
 import { formatPrice } from '../lib/format';
 import { tonePair } from '../lib/tones';
 import { ProductCard } from '../components/ProductCard';
@@ -53,14 +52,15 @@ function HeroProduct({ slug, className }: { slug: string; className: string }) {
 
 export function HomePage() {
   const { mode, selectedStore, setLocationOpen } = useShop();
+  const { heroSlides, recipes } = useCms();
   const [slide, setSlide] = useState(0);
-  const active = heroSlides[slide];
+  const active = heroSlides[slide % heroSlides.length];
   const featured = departments.flatMap((department) => productsByDepartment(department.slug).filter((product) => product.featured)).slice(0, 8);
 
   useEffect(() => {
     const timer = window.setInterval(() => setSlide((current) => (current + 1) % heroSlides.length), 7000);
     return () => window.clearInterval(timer);
-  }, []);
+  }, [heroSlides.length]);
 
   return (
     <div>

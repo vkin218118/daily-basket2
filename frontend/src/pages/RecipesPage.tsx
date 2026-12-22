@@ -1,12 +1,14 @@
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Clock3, ShoppingBasket, Users } from 'lucide-react';
-import { recipeBySlug, recipes, products } from '../data';
+import { products } from '../data';
+import { useCms } from '../store/CmsContext';
 import { ProductArt } from '../components/ProductArt';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { EmptyState } from '../components/EmptyState';
 import { ProductCard } from '../components/ProductCard';
 
 export function RecipesPage() {
+  const { recipes } = useCms();
   return (
     <div className="container-page py-7 sm:py-10">
       <Breadcrumbs items={[{ label: 'Recipes' }]} />
@@ -75,7 +77,10 @@ export function RecipesPage() {
 
 export function RecipeDetailPage() {
   const { slug = '' } = useParams();
-  const recipe = recipeBySlug(slug);
+  const { recipes, ready } = useCms();
+  const recipe = recipes.find((entry) => entry.slug === slug);
+
+  if (!recipe && !ready) return <div className="container-page py-12" role="status">Loading…</div>;
 
   if (!recipe) {
     return (
