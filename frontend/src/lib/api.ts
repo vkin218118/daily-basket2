@@ -20,9 +20,8 @@ import type {
   User,
 } from '../types';
 
-const meta = import.meta as ImportMeta & { env?: { VITE_API_BASE_URL?: string } };
 
-export const API_BASE_URL = (meta.env?.VITE_API_BASE_URL || 'http://localhost:3000').replace(/\/$/, '');
+export const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000').replace(/\/$/, '');
 
 export function resolveMediaUrl(url?: string | null): string | undefined {
   if (!url) return undefined;
